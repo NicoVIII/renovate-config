@@ -62,9 +62,9 @@
       "versioning": "regex:^(?<major>\\d+)\\.(?<minor>\\d+)\\.(?<patch>[1-9]\\d*)(\\.(?<build>[1-9]\\d*))?$"
     },
     {
-      "description": "These tags name the action, like read-versions/v0.1.0, which Renovate does not take for a version",
+      "description": "Tags that name the action, like read-versions/v0.1.0: Renovate does not take them for versions and skips them silently. Only tags with the same name are compared",
       "matchManagers": ["github-actions"],
-      "matchPackageNames": ["NicoVIII/actions"],
+      "matchCurrentValue": "/^.+\\/v\\d+\\.\\d+\\.\\d+$/",
       "overrideDatasource": "github-tags",
       "versioning": "regex:^(?<compatibility>.+)/v(?<major>\\d+)\\.(?<minor>\\d+)\\.(?<patch>\\d+)$"
     }
