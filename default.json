@@ -17,8 +17,9 @@
     "minimumReleaseAge": null
   },
   "git-submodules": {
-    "description": "Commits have no release to wait for",
+    "description": "Commits have no release to wait for. Monthly, because any commit counts as an update: weekly, the reminder to audit against the standards would hardly ever be gone",
     "enabled": true,
+    "schedule": ["* 0-7 1 * *"],
     "minimumReleaseAge": null
   },
   "customManagers": [

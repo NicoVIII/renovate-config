@@ -1,6 +1,6 @@
 # renovate-config
 
-Shared [Renovate](https://docs.renovatebot.com/) preset for [NicoVIII](https://github.com/NicoVIII)'s repositories: weekly update pull requests, 7 days after a release at the earliest, with minor and patch updates grouped.
+Shared [Renovate](https://docs.renovatebot.com/) preset for [NicoVIII](https://github.com/NicoVIII)'s repositories: weekly update pull requests, 7 days after a release at the earliest, with minor and patch updates grouped. Submodules are updated monthly.
 
 ## Using it
 
